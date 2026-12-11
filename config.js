@@ -8,42 +8,42 @@ window.SITE = {
 
   /* ---------- 1. الهوية ---------- */
   brand: {
-    latin: "Dar Bahri",                 // اسم المحل بالحروف اللاتينية
-    full: "Dar Bahri",            // الاسم الكامل (يظهر في أعلى الصفحة)
-    sub: ["مطعم سمك · بني ملال", "Poisson · Béni Mellal"]
+    latin: "Nour Café",
+    full: "Nour Café",
+    sub: ["مقهى · بني ملال", "Café · Béni Mellal"]
   },
   badge: ["موقع تجريبي", "Site démo"],
 
   /* ---------- 2. الاتصال ---------- */
   phone: {
-    display: "06 94 13 63 13",            // كما يظهر في الصفحة
-    tel: "+212694136313",                 // الرقم بالصيغة الدولية (للاتصال)
-    wa: "212694136313"                    // الرقم نفسه بدون + وبدون 0 (لواتساب)
+    display: "06 94 13 63 13",
+    tel: "+212694136313",
+    wa: "212694136313"
   },
 
   /* ---------- 3. العنوان والخريطة ---------- */
   address: {
     line: ["شارع محمد الخامس، بني ملال", "Avenue Mohammed V, Béni Mellal"],
-    note: ["قريب من وسط المدينة · على الشارع الرئيسي", "Près du centre-ville · sur la grande avenue"],
-    mapQuery: "Avenue Mohammed V, Beni Mellal"   // ما يُبحث عنه في خرائط جوجل
+    note: ["في وسط المدينة · قريب من الساحة الرئيسية", "Au centre-ville · près de la place principale"],
+    mapQuery: "Avenue Mohammed V, Beni Mellal"
   },
 
   /* ---------- 4. أوقات العمل ---------- */
   hours: [
-    { days: ["من الاثنين إلى الجمعة", "Lundi – Vendredi"], time: "12:00 – 23:00" },
-    { days: ["السبت والأحد", "Samedi – Dimanche"],         time: "12:00 – 00:00" }
+    { days: ["من الاثنين إلى الجمعة", "Lundi – Vendredi"], time: "07:00 – 23:00" },
+    { days: ["السبت والأحد", "Samedi – Dimanche"],         time: "08:00 – 00:00" }
   ],
 
   /* ---------- 5. أعلى الصفحة (Hero) ---------- */
   hero: {
     image: "hero.jpg",
     eyebrow: ["بني ملال · شارع محمد الخامس", "Béni Mellal · Avenue Mohammed V"],
-    title: ["سمك طازج،<br><em>مشوي على الجمر</em>", "Poisson frais,<br><em>grillé au feu de bois</em>"],
+    title: ["قهوة طازجة،<br><em>وحلويات كل صباح</em>", "Café frais,<br><em>et pâtisseries chaque matin</em>"],
     lede: [
-      "من البحر إلى المائدة: سمك، وقمرون، وطاجين بحري، وكل شيء يُحضَّر عند الطلب.",
-      "De la mer à la table : poisson, crevettes, tajine de la mer. Tout est préparé à la commande."
+      "قهوة، وشاي، وعصائر طبيعية، وحلويات طازجة، وفطور خفيف — كل شيء يُحضَّر عند الطلب.",
+      "Café, thé, jus frais, pâtisseries et petits déjeuners. Tout est préparé à la commande."
     ],
-    note: ["مفتوح كل يوم · 12:00 – 23:00", "Ouvert tous les jours · 12:00 – 23:00"],
+    note: ["مفتوح كل يوم · 07:00 – 23:00", "Ouvert tous les jours · 07:00 – 23:00"],
     ctaPrimary: ["اطلب أو احجز طاولة عبر واتساب", "Commander ou réserver sur WhatsApp"],
     ctaSecondary: ["تصفح قائمة الطعام", "Voir le menu"]
   },
@@ -52,72 +52,79 @@ window.SITE = {
   features: [
     {
       icon: "fish",
-      h: ["سمك طازج كل يوم", "Poisson du jour"],
-      p: ["نختار السمك في الصباح، دون تجميد.", "On choisit le poisson le matin même, pas de congélateur."]
+      h: ["قهوة محضّرة طازجة", "Café préparé minute"],
+      p: ["حبوب مختارة، وتُحضَّر كل كوب عند الطلب.", "Grains sélectionnés, chaque tasse préparée à la commande."]
     },
     {
       icon: "flame",
-      h: ["يُحضَّر عند الطلب", "Préparé à la commande"],
-      p: ["لا شيء مُعاد التسخين: يُعدّ الطبق بعد طلبك.", "Rien n'est réchauffé : on prépare à la commande."]
+      h: ["حلويات كل صباح", "Pâtisseries du matin"],
+      p: ["تُخبز في الصباح الباكر، طازجة كل يوم.", "Cuites tôt le matin, fraîches chaque jour."]
     },
     {
       icon: "people",
-      h: ["للعائلة والأصدقاء", "En famille ou entre amis"],
-      p: ["طاولات للجميع في جوّ هادئ ومريح.", "Des tables pour tous, dans une ambiance calme."]
+      h: ["مكان للعمل واللقاء", "Pour travailler ou se retrouver"],
+      p: ["طاولات هادئة، ومقاعد مريحة، وشبكة واي فاي.", "Tables calmes, sièges confortables et Wi-Fi."]
     }
   ],
 
   /* ---------- 7. قائمة الطعام (بالصور) ---------- */
   menu: {
     kicker: ["قائمة الطعام", "La carte"],
-    title: ["ما يقدمه المطعم اليوم", "Ce qu'il y a sur la table"],
+    title: ["ما يقدمه المقهى اليوم", "Ce qu'il y a sur la table"],
     sub: [
-      "سمك مشوي ومقلي، وطاجين بحري، ومقبلات، ويُقدَّم كل طبق مع الخبز والسلطة.",
-      "Poisson grillé, frit, tajine de la mer, entrées et accompagnements."
+      "قهوة وشاي، وعصائر طبيعية، وحلويات ومعجنات، وأطباق فطور خفيفة.",
+      "Cafés et thés, jus frais, pâtisseries et petits déjeuners."
     ],
     note: [
-      "الأطباق والأسعار المعروضة نماذج للعرض — تُستبدل بقائمة المطعم الفعلية.",
-      "Prix et plats donnés à titre d'exemple : la carte définitive se remplace par celle du restaurant."
+      "الأطباق والأسعار المعروضة نماذج للعرض — تُستبدل بقائمة المقهى الفعلية.",
+      "Prix et produits donnés à titre d'exemple : la carte définitive se remplace par celle du café."
     ],
     currency: "د.ه",
     categories: [
       {
-        title: ["مقبلات وحساء", "Entrées & soupes"],
+        title: ["القهوة والمشروبات الساخنة", "Cafés & boissons chaudes"],
         items: [
-          { n: ["شوربة سمك", "Soupe de poisson"], p: "15", img: "soup.jpg", d: ["حساء سمك بالطماطم والكزبرة.", "Bouillon de poisson, tomate, coriandre."] },
-          { n: ["سلطة مغربية", "Salade marocaine"], p: "20", d: ["طماطم، وفلفل، وبصل، وتونة.", "Tomate, poivron, oignon, thon."] },
-          { n: ["قمرون بالثوم", "Crevettes à l'ail"], p: "45", d: ["مقلي بزيت الزيتون والثوم.", "Sautées à l'huile d'olive et à l'ail."] }
+          { n: ["إسبريسو", "Espresso"], p: "12", img: "hero.jpg", d: ["قهوة مركزة من حبوب مختارة.", "Café serré, grains sélectionnés."] },
+          { n: ["كابتشينو", "Cappuccino"], p: "20", d: ["إسبريسو مع حليب مبخّر ورغوة ناعمة.", "Espresso, lait vapeur et mousse onctueuse."] },
+          { n: ["شاي بالنعناع", "Thé à la menthe"], p: "15", d: ["شاي أخضر طازج مع النعناع البلدي.", "Thé vert frais à la menthe."] },
+          { n: ["قهوة بالحليب", "Café au lait"], p: "18", d: ["قهوة مع حليب ساخن، خفيفة الحلاوة.", "Café et lait chaud, légèrement sucré."] }
         ]
       },
       {
-        title: ["من البحر", "De la mer"],
+        title: ["العصائر والمشروبات الباردة", "Jus & boissons fraîches"],
         items: [
-          { n: ["سمك مشوي على الجمر", "Poisson grillé"], p: "70", img: "hero.jpg", d: ["حسب الوزن، يُقدَّم مع الخبز والسلطة.", "Selon le poids, servi avec pain et salade."] },
-          { n: ["سمك مقلي", "Poisson frit"], p: "60", img: "fried.jpg", d: ["مغطى بالطحين، مقرمش، مع البطاطا.", "Pané à la farine, croustillant, avec frites."] },
-          { n: ["طاجين بحري", "Tajine de la mer"], p: "75", img: "tagine.jpg", d: ["سمك وقمرون، وطماطم، وزيتون، وليمون مخلل.", "Poisson et crevettes, tomate, olives, citron confit."] },
-          { n: ["كالامار مقلي", "Calamars frits"], p: "50", img: "calamari.jpg", d: ["حلقات مقرمشة مع صلصة بيضاء.", "Anneaux croustillants, sauce blanche."] }
+          { n: ["عصير برتقال طازج", "Jus d'orange frais"], p: "20", img: "juice.jpg", d: ["يُعصر عند الطلب، بدون سكر مضاف.", "Pressé à la commande, sans sucre ajouté."] },
+          { n: ["شاي مثلج بالنعناع", "Thé glacé à la menthe"], p: "22", d: ["شاي مثلج مع الليمون والنعناع.", "Thé glacé, citron et menthe."] },
+          { n: ["عصير الليمون", "Citronnade"], p: "18", d: ["ليمون طازج مع قليل من النعناع.", "Citron frais et une touche de menthe."] }
         ]
       },
       {
-        title: ["أطباق جانبية ومشروبات", "Accompagnements & boissons"],
+        title: ["الحلويات والمعجنات", "Pâtisseries & viennoiseries"],
         items: [
-          { n: ["بطاطا مقلية", "Frites"], p: "15", d: ["حصة كافية.", "Portion généreuse."] },
-          { n: ["خبز وسلطة", "Pain & salade"], p: "10", d: ["يُقدَّم مع كل طبق سمك.", "Servis avec chaque plat de poisson."] },
-          { n: ["مشروب أو شاي بالنعناع", "Boisson ou thé"], p: "10", d: ["مشروبات غازية، أو ماء، أو شاي بالنعناع.", "Sodas, eau, thé à la menthe."] }
+          { n: ["تشكيلة معجنات", "Assortiment de pâtisseries"], p: "30", img: "pastry.jpg", d: ["تشكيلة من الحلويات المغربية والكرواسون.", "Pâtisseries marocaines et croissants."] },
+          { n: ["كرواسون بالزبدة", "Croissant au beurre"], p: "10", d: ["مخبوز في الصباح، مقرمش من الخارج.", "Cuit le matin, croustillant."] },
+          { n: ["كعكة الشوكولاتة", "Gâteau au chocolat"], p: "25", d: ["قطعة كعكة شوكولاتة مع صوص الشوكولاتة.", "Part de gâteau au chocolat, sauce chocolat."] }
+        ]
+      },
+      {
+        title: ["فطور خفيف", "Petits déjeuners"],
+        items: [
+          { n: ["فطور مغربي", "Petit déjeuner marocain"], p: "45", img: "breakfast.jpg", d: ["مسمن، وعسل، وجبن، وزيتون، وشاي.", "Msemen, miel, fromage, olives et thé."] },
+          { n: ["توست بالجبن", "Toast au fromage"], p: "25", d: ["خبز محمص مع الجبن والزعتر.", "Pain grillé, fromage et thym."] }
         ]
       }
     ]
   },
 
-  /* ---------- 8. صور المطعم ---------- */
+  /* ---------- 8. صور المقهى ---------- */
   gallery: {
-    kicker: ["صور المطعم", "Le lieu"],
+    kicker: ["صور المقهى", "Le lieu"],
     title: ["كيف يبدو المكان", "À quoi ça ressemble"],
-    sub: ["صور توضيحية — تُستبدل بصور المطعم الحقيقية.", "Photos d'illustration, remplaçables par celles du restaurant."],
+    sub: ["صور توضيحية — تُستبدل بصور المقهى الحقيقية.", "Photos d'illustration, remplaçables par celles du café."],
     photos: [
       { src: "interior.jpg", wide: true, cap: ["القاعة", "La salle"] },
-      { src: "place-2.jpg",  wide: false, cap: ["الطاولات", "Les tables"] },
-      { src: "place-3.jpg",  wide: false, cap: ["السمك الطازج", "Le poisson du jour"] }
+      { src: "pastry.jpg",   wide: false, cap: ["الحلويات", "Les pâtisseries"] },
+      { src: "juice.jpg",    wide: false, cap: ["العصائر الطازجة", "Les jus frais"] }
     ]
   },
 
@@ -134,13 +141,13 @@ window.SITE = {
     kicker: ["آراء العملاء", "Avis clients"],
     title: ["ماذا يقول العملاء", "Ce que disent les clients"],
     note: [
-      "هذه الآراء نماذج للعرض — تُستبدل بآراء عملاء المطعم الحقيقيين.",
-      "Avis d'exemple — à remplacer par les vrais avis des clients du restaurant."
+      "هذه الآراء نماذج للعرض — تُستبدل بآراء عملاء المقهى الحقيقيين.",
+      "Avis d'exemple — à remplacer par les vrais avis des clients du café."
     ],
     items: [
-      { stars: 5, name: ["ياسين · بني ملال", "Yassine · Béni Mellal"], text: ["السمك طازج جدًا والخدمة سريعة. سنعود مرة أخرى.", "Poisson très frais et service rapide. On reviendra."] },
-      { stars: 5, name: ["سعاد · الفقيه بن صالح", "Souad · Fkih Ben Salah"], text: ["الطاجين البحري لذيذ، والسعر مناسب مقارنة بالجودة.", "Le tajine de la mer est délicieux, prix correct pour la qualité."] },
-      { stars: 4, name: ["مهدي · بني ملال", "Mehdi · Béni Mellal"], text: ["مكان هادئ ومناسب للعائلة، والكميات كافية.", "Endroit calme et familial, les portions sont généreuses."] }
+      { stars: 5, name: ["سارة · بني ملال", "Sara · Béni Mellal"], text: ["القهوة ممتازة والمكان هادئ، مناسب للعمل.", "Excellent café, endroit calme, parfait pour travailler."] },
+      { stars: 5, name: ["أمين · بني ملال", "Amine · Béni Mellal"], text: ["الحلويات طازجة والفطور المغربي لذيذ.", "Pâtisseries fraîches et le petit déjeuner marocain est délicieux."] },
+      { stars: 4, name: ["هدى · الفقيه بن صالح", "Houda · Fkih Ben Salah"], text: ["الخدمة سريعة والعصير طبيعي بالفعل.", "Service rapide et les jus sont vraiment frais."] }
     ]
   },
 
@@ -148,8 +155,8 @@ window.SITE = {
   social: {
     label: ["تابعونا", "Suivez-nous"],
     pending: ["يُضاف", "à ajouter"],
-    instagram: "",     // ضع رابط إنستغرام هنا، مثال: https://instagram.com/...
-    facebook: ""       // ضع رابط فيسبوك هنا
+    instagram: "",
+    facebook: ""
   },
 
   /* ---------- 12. التثبيت على الهاتف ---------- */
@@ -180,17 +187,17 @@ window.SITE = {
   },
   footer: {
     note: [
-      "<b>موقع تجريبي (ديمو).</b> الصور والأسعار والآراء نماذج — تُستبدل بمعطيات المطعم. تصميم: أحمد برشاش — مواقع للمحلات.",
-      "<b>Site de démonstration (démo).</b> Photos, prix et avis d'exemple — à remplacer par ceux du restaurant. Conçu par Ahmed Berrechach, création de sites pour commerces."
+      "<b>موقع تجريبي (ديمو).</b> الصور والأسعار والآراء نماذج — تُستبدل بمعطيات المقهى. تصميم: أحمد برشاش — مواقع للمحلات.",
+      "<b>Site de démonstration (démo).</b> Photos, prix et avis d'exemple — à remplacer par ceux du café. Conçu par Ahmed Berrechach, création de sites pour commerces."
     ]
   },
 
   /* ---------- 14. معلومات الصفحة (SEO) ---------- */
   meta: {
-    title: ["Dar Bahri — سمك طازج في بني ملال", "Dar Bahri — poisson frais à Béni Mellal"],
+    title: ["Nour Café — مقهى في بني ملال", "Nour Café — café à Béni Mellal"],
     description: [
-      "Dar Bahri — مطعم سمك في بني ملال، شارع محمد الخامس. سمك طازج مشوي على الجمر، وقمرون، وطاجين بحري. الحجز والتواصل عبر واتساب.",
-      "Dar Bahri — restaurant de poisson à Béni Mellal. Poisson grillé, crevettes, tajine de la mer. Réservation par WhatsApp."
+      "Nour Café — مقهى في بني ملال، شارع محمد الخامس. قهوة طازجة، وشاي، وعصائر طبيعية، وحلويات وفطور خفيف. الحجز والتواصل عبر واتساب.",
+      "Nour Café — café à Béni Mellal. Cafés, thés, jus frais, pâtisseries et petits déjeuners. Réservation par WhatsApp."
     ]
   }
 };
